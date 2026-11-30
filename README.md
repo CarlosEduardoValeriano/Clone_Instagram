@@ -1,11 +1,47 @@
-# Sample Snack app
+# Instagram Clone
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+Projeto desenvolvido como atividade em sala de aula, com o objetivo de recriar uma versão simplificada do perfil do Instagram.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+## 🎯 Objetivo
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+Praticar o desenvolvimento mobile recriando a tela de perfil do Instagram, aplicando conceitos de componentização, estado e estilização em React Native.
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+## 🛠️ Tecnologias utilizadas
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+- [Expo](https://expo.dev/)
+- [React Native](https://reactnative.dev/)
+- JavaScript
+
+## ✨ Funcionalidades
+
+- Exibição de foto de perfil, nome de usuário e estatísticas (publicações, seguidores, seguindo)
+- Botão de seguir/deixar de seguir com atualização do contador de seguidores
+- Grade de destaques (stories salvos)
+- Grade de publicações em miniatura
+
+## 🚀 Como rodar o projeto
+
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com/SEU_USUARIO/NOME_DO_REPO.git
+   ```
+2. Entre na pasta do projeto:
+   ```bash
+   cd NOME_DO_REPO
+   ```
+3. Instale as dependências:
+   ```bash
+   npm install
+   ```
+4. Inicie o projeto com Expo:
+   ```bash
+   npx expo start
+   ```
+
+## 📱 Visualização
+
+O projeto pode ser aberto no navegador, em um emulador Android/iOS, ou diretamente no celular usando o app **Expo Go**.
+
+---
+
+Projeto acadêmico, sem fins comerciais.
