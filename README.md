@@ -23,11 +23,11 @@ Praticar o desenvolvimento mobile recriando a tela de perfil do Instagram, aplic
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/SEU_USUARIO/NOME_DO_REPO.git
+   git clone https://github.com/CarlosEduardoValeriano/Clone_Instagram
    ```
 2. Entre na pasta do projeto:
    ```bash
-   cd NOME_DO_REPO
+   cd Clone_Instagram
    ```
 3. Instale as dependências:
    ```bash
